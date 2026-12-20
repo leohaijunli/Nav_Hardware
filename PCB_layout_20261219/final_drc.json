@@ -1,0 +1,1300 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T16:39:38",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "MX_IMU.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [+3.3V] of U17 on F.Cu",
+                    "pos": {
+                        "x": 42.8375,
+                        "y": 100.65
+                    },
+                    "uuid": "c2b2bdeb-18ae-42c8-b5a3-12d08c290be7"
+                },
+                {
+                    "description": "Pad 1 [+3.3V] of C46 on F.Cu",
+                    "pos": {
+                        "x": 45.6,
+                        "y": 99.725
+                    },
+                    "uuid": "54285354-2f29-4d36-a990-dafbe451d070"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+3.3V] of C46 on F.Cu",
+                    "pos": {
+                        "x": 45.6,
+                        "y": 99.725
+                    },
+                    "uuid": "54285354-2f29-4d36-a990-dafbe451d070"
+                },
+                {
+                    "description": "Track [+3.3V] on F.Cu, length 0.6930 mm",
+                    "pos": {
+                        "x": 48.0411,
+                        "y": 98.3303
+                    },
+                    "uuid": "4fd6d798-3516-4682-a876-9226e69ff400"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [+3.3V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 79.28
+                    },
+                    "uuid": "2be45ae6-e810-4546-9a3c-fb31e7da1508"
+                },
+                {
+                    "description": "Pad 1 [+3.3V] of R49 on F.Cu",
+                    "pos": {
+                        "x": 49.475,
+                        "y": 76.2
+                    },
+                    "uuid": "85cf10da-fd5e-470b-afae-8f478fe8776d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [+3.3V] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 51.449972,
+                        "y": 101.077209
+                    },
+                    "uuid": "5a933c5e-0fd5-443b-86e1-cffc45987b48"
+                },
+                {
+                    "description": "Pad 1 [+3.3V] of R55 on F.Cu",
+                    "pos": {
+                        "x": 50.8,
+                        "y": 102.175
+                    },
+                    "uuid": "5e671e5e-3da2-482f-bc75-c97e2a247698"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'HAT_GND_B' [GND] on B.Cu, priority 3",
+                    "pos": {
+                        "x": 91.0,
+                        "y": 61.0
+                    },
+                    "uuid": "f2863988-e0b4-4aed-a8eb-18bf6be8eb80"
+                },
+                {
+                    "description": "Pad 2 [GND] of D8 on B.Cu",
+                    "pos": {
+                        "x": 46.05,
+                        "y": 110.0
+                    },
+                    "uuid": "cadc50dc-f169-483a-baff-2165b03f26bb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RPI_3V3] on F.Cu, length 6.2460 mm",
+                    "pos": {
+                        "x": 53.998,
+                        "y": 68.052
+                    },
+                    "uuid": "4f9da9d1-d258-4dd2-9b20-507bba2d58bd"
+                },
+                {
+                    "description": "Pad 1 [RPI_3V3] of R52 on F.Cu",
+                    "pos": {
+                        "x": 51.175,
+                        "y": 74.3
+                    },
+                    "uuid": "b5e992a8-b61e-46c0-99d4-18db1b471ae7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RPI_3V3] on F.Cu, length 1.0663 mm",
+                    "pos": {
+                        "x": 55.796,
+                        "y": 75.516
+                    },
+                    "uuid": "579be9d6-232e-4e36-8215-c70353b9ee63"
+                },
+                {
+                    "description": "Pad 1 [RPI_3V3] of R43 on F.Cu",
+                    "pos": {
+                        "x": 60.675,
+                        "y": 79.6
+                    },
+                    "uuid": "00330045-82ef-47b8-9272-2a1bf98363cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [RPI_3V3] of R43 on F.Cu",
+                    "pos": {
+                        "x": 60.675,
+                        "y": 79.6
+                    },
+                    "uuid": "00330045-82ef-47b8-9272-2a1bf98363cd"
+                },
+                {
+                    "description": "Pad 8 [RPI_3V3] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 79.195
+                    },
+                    "uuid": "881460e6-9e7b-449c-bdc5-444eba1dbc6d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [RPI_3V3] of R44 on F.Cu",
+                    "pos": {
+                        "x": 60.675,
+                        "y": 81.6
+                    },
+                    "uuid": "bcecff32-51e3-4c68-90e4-7592a0bb0f3d"
+                },
+                {
+                    "description": "Pad 1 [RPI_3V3] of R43 on F.Cu",
+                    "pos": {
+                        "x": 60.675,
+                        "y": 79.6
+                    },
+                    "uuid": "00330045-82ef-47b8-9272-2a1bf98363cd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [RPI_3V3] of C41 on F.Cu",
+                    "pos": {
+                        "x": 71.9,
+                        "y": 78.925
+                    },
+                    "uuid": "3729b1c1-b91a-4523-ba13-c7d5c3846107"
+                },
+                {
+                    "description": "Pad 8 [RPI_3V3] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 79.195
+                    },
+                    "uuid": "881460e6-9e7b-449c-bdc5-444eba1dbc6d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [RPI_3V3] of C41 on F.Cu",
+                    "pos": {
+                        "x": 71.9,
+                        "y": 78.925
+                    },
+                    "uuid": "3729b1c1-b91a-4523-ba13-c7d5c3846107"
+                },
+                {
+                    "description": "Pad 1 [RPI_3V3] of R45 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 83.225
+                    },
+                    "uuid": "f64e393c-274b-422e-8a3a-99afa14a6509"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/MCU/USER_KEY] of R49 on F.Cu",
+                    "pos": {
+                        "x": 51.125,
+                        "y": 76.2
+                    },
+                    "uuid": "cd675594-31ef-4ae2-a7ee-c12be440691a"
+                },
+                {
+                    "description": "Pad 2 [/MCU/USER_KEY] of SW3 on F.Cu",
+                    "pos": {
+                        "x": 48.199998,
+                        "y": 78.9
+                    },
+                    "uuid": "88040348-d706-46bc-975e-a10f442df9f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 54 [/MCU/USER_KEY] of U4 on F.Cu",
+                    "pos": {
+                        "x": 51.315748,
+                        "y": 92.583186
+                    },
+                    "uuid": "1e4c775f-ea8d-4305-bc98-963525d5f9ba"
+                },
+                {
+                    "description": "Pad 1 [/MCU/USER_KEY] of C45 on F.Cu",
+                    "pos": {
+                        "x": 53.4,
+                        "y": 79.775
+                    },
+                    "uuid": "43e788db-909d-4173-acb5-5bceaf0c50c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/MCU/USER_KEY] of C45 on F.Cu",
+                    "pos": {
+                        "x": 53.4,
+                        "y": 79.775
+                    },
+                    "uuid": "43e788db-909d-4173-acb5-5bceaf0c50c2"
+                },
+                {
+                    "description": "Pad 2 [/MCU/USER_KEY] of R49 on F.Cu",
+                    "pos": {
+                        "x": 51.125,
+                        "y": 76.2
+                    },
+                    "uuid": "cd675594-31ef-4ae2-a7ee-c12be440691a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/ID_SD] of R43 on F.Cu",
+                    "pos": {
+                        "x": 62.325,
+                        "y": 79.6
+                    },
+                    "uuid": "415e8b73-7db4-4343-96c9-9befa5ee6320"
+                },
+                {
+                    "description": "Pad 5 [/RaspberryPi_HAT/ID_SD] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 83.005
+                    },
+                    "uuid": "03a5f3d9-dbab-4c2a-b6e6-f4e984ca1c75"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 27 [/RaspberryPi_HAT/ID_SD] of J4",
+                    "pos": {
+                        "x": 70.42,
+                        "y": 66.378
+                    },
+                    "uuid": "4aae7ba8-57ee-4468-87ae-2927205a1c92"
+                },
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/ID_SD] of R43 on F.Cu",
+                    "pos": {
+                        "x": 62.325,
+                        "y": 79.6
+                    },
+                    "uuid": "415e8b73-7db4-4343-96c9-9befa5ee6320"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/ID_SC] of R44 on F.Cu",
+                    "pos": {
+                        "x": 62.325,
+                        "y": 81.6
+                    },
+                    "uuid": "d50c8b6e-5a3e-4188-9397-87d72e60b79a"
+                },
+                {
+                    "description": "Pad 6 [/RaspberryPi_HAT/ID_SC] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 81.735
+                    },
+                    "uuid": "1a154c8e-dcf1-4c94-bd4c-93bd22d21eab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [/RaspberryPi_HAT/ID_SC] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 81.735
+                    },
+                    "uuid": "1a154c8e-dcf1-4c94-bd4c-93bd22d21eab"
+                },
+                {
+                    "description": "PTH pad 28 [/RaspberryPi_HAT/ID_SC] of J4",
+                    "pos": {
+                        "x": 70.42,
+                        "y": 63.838001
+                    },
+                    "uuid": "c0b877ff-6438-4606-96b0-8ed3445fb903"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [/RaspberryPi_HAT/ID_WP] of U15 on F.Cu",
+                    "pos": {
+                        "x": 69.475,
+                        "y": 80.465
+                    },
+                    "uuid": "6aea7389-0256-4c17-9141-04b8edd9a798"
+                },
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/ID_WP] of R45 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 81.575
+                    },
+                    "uuid": "4b2623e9-f3aa-4fd6-8448-e2163f92e912"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/ID_WP] of R45 on F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 81.575
+                    },
+                    "uuid": "4b2623e9-f3aa-4fd6-8448-e2163f92e912"
+                },
+                {
+                    "description": "Pad 1 [/RaspberryPi_HAT/ID_WP] of TP1 on F.Cu",
+                    "pos": {
+                        "x": 74.2,
+                        "y": 79.3
+                    },
+                    "uuid": "79c1c897-5b84-4ba5-83eb-518c407fac55"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/Connectors/CAN_S] of R56 on B.Cu",
+                    "pos": {
+                        "x": 49.575,
+                        "y": 93.5
+                    },
+                    "uuid": "2e9d1c96-a029-4b69-8444-415033f06478"
+                },
+                {
+                    "description": "Pad 2 [/Connectors/CAN_S] of R55 on F.Cu",
+                    "pos": {
+                        "x": 50.8,
+                        "y": 103.825
+                    },
+                    "uuid": "b0cdd18d-edf8-49bc-bc32-fd85e2c0112a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/Connectors/CAN_S] of R55 on F.Cu",
+                    "pos": {
+                        "x": 50.8,
+                        "y": 103.825
+                    },
+                    "uuid": "b0cdd18d-edf8-49bc-bc32-fd85e2c0112a"
+                },
+                {
+                    "description": "Pad 8 [/Connectors/CAN_S] of U7 on F.Cu",
+                    "pos": {
+                        "x": 51.25,
+                        "y": 105.745
+                    },
+                    "uuid": "9d088716-57b8-4663-a2a5-c1308d4a399c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(Q4-G)] of R54 on F.Cu",
+                    "pos": {
+                        "x": 45.675,
+                        "y": 74.0
+                    },
+                    "uuid": "f4f355b0-e1a6-4479-9ee4-326e94099e0c"
+                },
+                {
+                    "description": "Pad 2 [Net-(Q4-G)] of R53 on B.Cu",
+                    "pos": {
+                        "x": 50.575,
+                        "y": 91.2
+                    },
+                    "uuid": "3abf4a24-2c81-4dde-8919-5664326fc67f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(Q4-G)] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 49.4625,
+                        "y": 70.55
+                    },
+                    "uuid": "346360b3-739f-4ed3-800b-00d973355c95"
+                },
+                {
+                    "description": "Pad 1 [Net-(Q4-G)] of R54 on F.Cu",
+                    "pos": {
+                        "x": 45.675,
+                        "y": 74.0
+                    },
+                    "uuid": "f4f355b0-e1a6-4479-9ee4-326e94099e0c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [Net-(R50-Pad2)] of U17 on F.Cu",
+                    "pos": {
+                        "x": 40.5625,
+                        "y": 101.6
+                    },
+                    "uuid": "b0057916-edf9-4cb9-9238-e47cdd6163d3"
+                },
+                {
+                    "description": "Pad 1 [Net-(R50-Pad2)] of R51 on F.Cu",
+                    "pos": {
+                        "x": 40.875,
+                        "y": 106.0
+                    },
+                    "uuid": "4b6bce73-2b60-4337-ac20-d414e26f151e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [Net-(R50-Pad2)] of R51 on F.Cu",
+                    "pos": {
+                        "x": 40.875,
+                        "y": 106.0
+                    },
+                    "uuid": "4b6bce73-2b60-4337-ac20-d414e26f151e"
+                },
+                {
+                    "description": "Pad 2 [Net-(R50-Pad2)] of R50 on B.Cu",
+                    "pos": {
+                        "x": 43.8,
+                        "y": 110.025
+                    },
+                    "uuid": "47184d84-11b4-44d1-8b65-fdb674cc972b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [SYNC_IN] of U17 on F.Cu",
+                    "pos": {
+                        "x": 42.8375,
+                        "y": 102.55
+                    },
+                    "uuid": "594f2b03-016a-4e01-8d0a-fb395652b0c8"
+                },
+                {
+                    "description": "Pad 14 [SYNC_IN] of U4 on F.Cu",
+                    "pos": {
+                        "x": 59.740748,
+                        "y": 99.508186
+                    },
+                    "uuid": "00befb40-fe78-4164-991b-b31b69d53053"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 11 [/RaspberryPi_HAT/IMU_DRDY_N] of J4",
+                    "pos": {
+                        "x": 50.1,
+                        "y": 66.378
+                    },
+                    "uuid": "675b035d-7d2d-474e-b8a0-64cd2f8281fc"
+                },
+                {
+                    "description": "Pad 3 [/RaspberryPi_HAT/IMU_DRDY_N] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 51.3375,
+                        "y": 71.5
+                    },
+                    "uuid": "f3ea37bf-4cb3-4a72-9828-0f136d5a2d25"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [/RaspberryPi_HAT/IMU_DRDY_N] of Q4 on F.Cu",
+                    "pos": {
+                        "x": 51.3375,
+                        "y": 71.5
+                    },
+                    "uuid": "f3ea37bf-4cb3-4a72-9828-0f136d5a2d25"
+                },
+                {
+                    "description": "Pad 2 [/RaspberryPi_HAT/IMU_DRDY_N] of R52 on F.Cu",
+                    "pos": {
+                        "x": 52.825,
+                        "y": 74.3
+                    },
+                    "uuid": "338f59c6-258d-400d-969e-e08d4af0cbc1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 51 [DRDY_EN] of U4 on F.Cu",
+                    "pos": {
+                        "x": 51.315748,
+                        "y": 91.083186
+                    },
+                    "uuid": "dad8bc0e-187b-4b49-9ee3-747f43adaaf2"
+                },
+                {
+                    "description": "Pad 1 [DRDY_EN] of R53 on B.Cu",
+                    "pos": {
+                        "x": 52.225,
+                        "y": 91.2
+                    },
+                    "uuid": "56f3ba36-be74-46c6-91cb-2f1a4e420d8a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [CAN_SILENT] of R56 on B.Cu",
+                    "pos": {
+                        "x": 51.225,
+                        "y": 93.5
+                    },
+                    "uuid": "d3663521-657c-45a2-8a41-6d11fd860b89"
+                },
+                {
+                    "description": "Pad 52 [CAN_SILENT] of U4 on F.Cu",
+                    "pos": {
+                        "x": 51.315748,
+                        "y": 91.583186
+                    },
+                    "uuid": "55bad238-18d5-4b8c-8000-5573e37b2d02"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [/Connectors/SYNC_EXT] of D8 on B.Cu",
+                    "pos": {
+                        "x": 45.35,
+                        "y": 110.0
+                    },
+                    "uuid": "7ab234db-92e6-47d6-b11b-3aa71d99b83b"
+                },
+                {
+                    "description": "Pad 1 [/Connectors/SYNC_EXT] of R50 on B.Cu",
+                    "pos": {
+                        "x": 43.8,
+                        "y": 108.375
+                    },
+                    "uuid": "c2afeb10-7965-4145-be03-85f352ffc0a7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [/Connectors/SYNC_EXT] of J12 on B.Cu",
+                    "pos": {
+                        "x": 45.7,
+                        "y": 112.35
+                    },
+                    "uuid": "2b7c02d9-7205-4e33-ad64-27cf8a0b1197"
+                },
+                {
+                    "description": "Pad 1 [/Connectors/SYNC_EXT] of D8 on B.Cu",
+                    "pos": {
+                        "x": 45.35,
+                        "y": 110.0
+                    },
+                    "uuid": "7ab234db-92e6-47d6-b11b-3aa71d99b83b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 52.740748,
+                        "y": 102.008186
+                    },
+                    "uuid": "01a27407-7a07-4ae0-ae37-0ff01a033e54"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_0805_2012Metric' does not match copy in library 'Inductor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint FB1",
+                    "pos": {
+                        "x": 58.665748,
+                        "y": 104.583186
+                    },
+                    "uuid": "067cd412-700c-478b-b004-8119084a16c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 53.665748,
+                        "y": 106.083186
+                    },
+                    "uuid": "0773227c-583a-4899-acb3-822d68da8417"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 71.0511,
+                        "y": 100.82026
+                    },
+                    "uuid": "18058304-6132-4d5a-8265-c8429291af3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C13",
+                    "pos": {
+                        "x": 58.665748,
+                        "y": 101.083186
+                    },
+                    "uuid": "245fcf1d-92f7-4abd-8841-c2fe0353c855"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 41.95,
+                        "y": 80.9
+                    },
+                    "uuid": "27693030-2e82-4165-a3d3-583bea7562d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 62.665748,
+                        "y": 101.583186
+                    },
+                    "uuid": "284ccce9-2915-480f-8b95-859a38c0b0c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 70.240748,
+                        "y": 89.008186
+                    },
+                    "uuid": "2d1c4a5a-905d-4c20-b408-824ee42b5f5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 48.0511,
+                        "y": 90.32026
+                    },
+                    "uuid": "2fb7711a-c6db-47eb-8152-eb0f4847e026"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 48.4511,
+                        "y": 94.52026
+                    },
+                    "uuid": "325650bd-a91c-42a5-84c9-d9c9d65cc8d1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 51.635872,
+                        "y": 87.950254
+                    },
+                    "uuid": "3802ba4a-8cbf-4e3b-93e6-b11ff59fea1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 69.740748,
+                        "y": 95.508186
+                    },
+                    "uuid": "4e1ae6a1-ab4e-45ea-86fa-14547ad39aa0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 54.5,
+                        "y": 108.1
+                    },
+                    "uuid": "54df6852-03be-42b4-8fa2-a56ca90d85c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 39.2761,
+                        "y": 76.32026
+                    },
+                    "uuid": "5a532157-0416-413e-bc43-cc0695b3f8de"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 63.155748,
+                        "y": 99.583186
+                    },
+                    "uuid": "6700ff45-b00b-4a53-8e41-adaf1171df60"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 51.5511,
+                        "y": 85.82026
+                    },
+                    "uuid": "7531769c-46a2-427b-8fbc-9530ada02424"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 58.665748,
+                        "y": 102.083186
+                    },
+                    "uuid": "78086996-e97e-4855-a69d-fbe919c24644"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 64.740748,
+                        "y": 92.008186
+                    },
+                    "uuid": "7a31fae6-3959-4d8d-89a1-79aa6364cde5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 48.0511,
+                        "y": 97.82026
+                    },
+                    "uuid": "7fe8f6ed-bc91-4538-9455-7ea03dcd90e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 70.678189,
+                        "y": 92.797709
+                    },
+                    "uuid": "87fe0d42-ac5e-4592-8321-4a87e1654614"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 62.73222,
+                        "y": 88.696762
+                    },
+                    "uuid": "9a55ffcb-0e6e-4453-86ab-0edbd16ba9ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 50.665748,
+                        "y": 89.083186
+                    },
+                    "uuid": "a3c3f5b8-d63f-4c76-856e-d1a9114c42e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 48.0511,
+                        "y": 92.32026
+                    },
+                    "uuid": "a7bc3525-5156-40bb-b37c-a30a7327e43c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0603_1608Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 58.3,
+                        "y": 107.5
+                    },
+                    "uuid": "b00df80f-bba8-4cb8-a512-8111cc2e924c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 64.740748,
+                        "y": 87.508186
+                    },
+                    "uuid": "b4a704f7-aa57-49ce-b419-c3753d8999be"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R_0402_1005Metric' does not match copy in library 'Resistor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 66.665748,
+                        "y": 99.583186
+                    },
+                    "uuid": "b5464bd1-f914-4dc7-9f4d-a4f52ac70a24"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 50.740748,
+                        "y": 100.008186
+                    },
+                    "uuid": "c0559222-adf5-4a25-b03c-0059e7c5ff35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 110.0
+                    },
+                    "uuid": "eb33e6cb-77e1-4e78-9220-f3e20f567ea0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 44.35,
+                        "y": 107.795
+                    },
+                    "uuid": "eb87179f-65ed-445a-bc68-2041f93e3551"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0603_1608Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C19",
+                    "pos": {
+                        "x": 71.240748,
+                        "y": 91.508186
+                    },
+                    "uuid": "f09313dc-ecb6-483d-ae31-7a42a2e78eca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 64.490748,
+                        "y": 97.353186
+                    },
+                    "uuid": "f1692e92-286a-4dfd-95c7-ac3ddb21a4e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 50.665748,
+                        "y": 98.583186
+                    },
+                    "uuid": "f70dc230-4c17-4735-9d8b-38a3d432c8ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'PinSocket_2x20_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 37.4,
+                        "y": 66.378
+                    },
+                    "uuid": "dc7bea0e-f008-4c7d-a398-83263569611b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

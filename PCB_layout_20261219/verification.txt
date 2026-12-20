@@ -1,0 +1,8 @@
+﻿Unchanged old footprint geometry, layer and uuid: 116 of 116 Changed: set()
+Added routing objects: 0 Changed: 0
+Removed obsolete S-GND branch: segment (start 53.185748 106.083186) (end 52.3 106.083186) (width 0.25) (layer "F.Cu") (net "GND") (uuid "78b21daf-5127-4e66-8947-7f85bab6d5bb")
+Removed obsolete S-GND branch: segment (start 51.25 105.745) (end 52.3 105.745) (width 0.25) (layer "F.Cu") (net "GND") (uuid "73b45883-b74d-4959-9a4b-47bf8b6183fe")
+Removed obsolete S-GND branch: segment (start 52.3 106.083186) (end 52.3 105.745) (width 0.25) (layer "F.Cu") (net "GND") (uuid "c07d74b5-7cbe-453b-9d0b-de48f1e65db7")
+Removed obsolete S-GND branch: via (at 52.3 105.745) (size 0.8) (drill 0.4) (layers "F.Cu" "B.Cu") (free yes) (net "GND") (uuid "39dcf8aa-a0d8-4b88-827f-552d72d631d8")
+J12 ('Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal', 'B.Cu', '45.7 114.2 180', 'f959a90c-50a8-4c85-bf93-c5f04d0a146d')
+PASS

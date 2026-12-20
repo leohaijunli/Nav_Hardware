@@ -1,0 +1,43 @@
+{
+    "created_at":  "2026-11-25T22:47:46.8396175-07:00",
+    "source":  "Hardware-Timon_IMU",
+    "target":  "designs/IMU_RPi_HAT",
+    "files":  [
+                  {
+                      "path":  "MX_IMU.kicad_pro",
+                      "sha256":  "2A27A901654BCD940A2BB31B1961B0BB6A058ECC595469778C5975CE94D337C0"
+                  },
+                  {
+                      "path":  "MX_IMU.kicad_pcb",
+                      "sha256":  "BF2D6340E18E54A238BF9314DAB6F6B93382637356149C5FFFBA4D611C21FD07"
+                  },
+                  {
+                      "path":  "MX_IMU.kicad_sch",
+                      "sha256":  "30888CDECF7E895007DFCF12C5F4009ECE4299DE251A74F9FDE5AAAA535238F7"
+                  },
+                  {
+                      "path":  "MCU.kicad_sch",
+                      "sha256":  "B6DEF07FCC5F51251638A8C52DF3B0D9826A6BC95238B958F0EAFB43503EB38E"
+                  },
+                  {
+                      "path":  "Periph.kicad_sch",
+                      "sha256":  "9D1BE3281CC2090CA35BFFA267090E7F9F41022485B27CE48538A2DD311FA878"
+                  },
+                  {
+                      "path":  "PowerSupply.kicad_sch",
+                      "sha256":  "640E9A3AE6F558AA6121AFC7ECECD25F243D2898A9A09BC9C0FE8F6650A7ACE6"
+                  },
+                  {
+                      "path":  "Connectors.kicad_sch",
+                      "sha256":  "FC42A41F12B18204868891895C8DF73B4833C2B2E0513AE3D96286C4FFA3E9A6"
+                  },
+                  {
+                      "path":  "fp-lib-table",
+                      "sha256":  "E5455FB1D6251479B4BB9E998732160B041C562DB13E92188DED714C3F5A4BF7"
+                  },
+                  {
+                      "path":  "sym-lib-table",
+                      "sha256":  "EF4410D67EA68C61976CD35E78D901E9C6C6633696F0CE0720385AABF592AAF4"
+                  }
+              ]
+}
