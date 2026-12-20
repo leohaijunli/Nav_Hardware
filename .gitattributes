@@ -3,3 +3,7 @@ Pi5_GS_HAT/System.glb filter=lfs diff=lfs merge=lfs -text
 Pi5_GS_HAT/CAD.zip filter=lfs diff=lfs merge=lfs -text
 PCB_route_20261219/MX_IMU.step filter=lfs diff=lfs merge=lfs -text
 Pi5_GS_HAT/Print_kit.zip filter=lfs diff=lfs merge=lfs -text
+Pi5_GS_Active/Print_kit.zip filter=lfs diff=lfs merge=lfs -text
+Pi5_GS_Active/System.step filter=lfs diff=lfs merge=lfs -text
+Pi5_GS_Active/System.glb filter=lfs diff=lfs merge=lfs -text
+Pi5_GS_Active/CAD.zip filter=lfs diff=lfs merge=lfs -text
